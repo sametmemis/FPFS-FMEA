@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article below."
+title: "FPFS-FMEA: Fuzzy parameterized fuzzy soft matrices-based failure mode and effects analysis"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/sametmemis/FPFS-FMEA"
+authors:
+  - family-names: "Memiş"
+    given-names: "Samet"
+    affiliation: "Bandırma Onyedi Eylül University"
+    orcid: "https://orcid.org/0000-0002-0958-5872"
+  - family-names: "Ceylan"
+    given-names: "Bulut Ozan"
+    affiliation: "Bandırma Onyedi Eylül University"
+    orcid: "https://orcid.org/0000-0003-1182-3566"
+keywords:
+  - FMEA
+  - fpfs-matrices
+  - risk analysis
+  - ship lubricating oil system
+preferred-citation:
+  type: article
+  title: "Fuzzy parameterized fuzzy soft matrices-based failure mode and effects analysis (FPFS-FMEA) with ship lubricating oil system risk assessment"
+  authors:
+    - family-names: "Ceylan"
+      given-names: "Bulut Ozan"
+      orcid: "https://orcid.org/0000-0003-1182-3566"
+    - family-names: "Memiş"
+      given-names: "Samet"
+      orcid: "https://orcid.org/0000-0002-0958-5872"
+  journal: "Ocean Engineering"
+  volume: 342
+  start: 123049
+  year: 2025
+  doi: "10.1016/j.oceaneng.2025.123049"
